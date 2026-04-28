@@ -9,7 +9,7 @@
   <meta name="color-scheme" content="dark light" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; upgrade-insecure-requests"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
   />
   <meta
     name="description"
@@ -166,7 +166,7 @@
               Implemented a post-quantum cryptographic prototype and evaluated it
               against selected quantum attack models for resilience analysis.
             </p>
-            <a href="#" aria-label="Project one link">Project Details</a>
+            <a href="https://github.com/Arunkasthuri25/LatticeLock-Quantum-Attack-Resistant-Security" aria-label="LatticeLock GitHub repository" target="_blank" rel="noopener noreferrer">Project Details</a>
           </article>
           <article class="card">
             <h3>Network Monitoring & Intrusion Detection</h3>
@@ -174,7 +174,7 @@
               Deployed Security Onion to detect port scans, brute-force attempts, and
               lateral movement by correlating network telemetry and alert data.
             </p>
-            <a href="#" aria-label="Project two link">Project Details</a>
+            <a href="https://github.com/Arunkasthuri25/Signature-verification" aria-label="Signature verification GitHub repository" target="_blank" rel="noopener noreferrer">Project Details</a>
           </article>
           <article class="card">
             <h3>Wi-Fi De-Auth Tool Using ESP-32</h3>
@@ -201,8 +201,8 @@
       <div class="container">
         <h2>Blog</h2>
         <p>
-          Security articles and community submissions. Viewer posts are emailed to me
-          for review and only published after my approval.
+          Security articles and community submissions. Anyone can upload a blog and it
+          will appear immediately below.
         </p>
 
         <div class="blog-grid">
@@ -212,8 +212,8 @@
               id="viewerPostForm"
               class="blog-form"
               enctype="multipart/form-data"
-              action="https://formsubmit.co/imarunkasthuri@gmail.com"
-              method="POST"
+              action="#"
+              method="post"
             >
               <label for="viewerName">Your Name</label>
               <input id="viewerName" name="viewerName" type="text" required />
@@ -232,18 +232,18 @@
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
               />
 
-              <button type="submit" class="btn btn-primary">Submit for Approval</button>
-              <input type="hidden" name="_subject" value="Blog Approval Request" />
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_honey" value="" />
-              <input type="hidden" name="_next" value="https://arunkasthuri25.github.io/Dexter-Portfolio/" />
+              <button type="submit" class="btn btn-primary">Publish Blog</button>
+              <p id="viewerStatus" class="small-note" aria-live="polite"></p>
             </form>
           </article>
         </div>
+        <div class="blog-block">
+          <h3>Published Blogs</h3>
+          <div id="publishedBlogs" class="blog-grid"></div>
+          <p id="publishedBlogsStatus" class="small-note"></p>
+        </div>
         <p class="small-note">
-          Every submission is sent to my email with attachment. I review and
-          manually publish approved blogs.
+          Blogs are published instantly and saved in this browser.
         </p>
       </div>
     </section>
